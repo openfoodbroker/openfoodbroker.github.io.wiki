@@ -1,0 +1,1 @@
+![Open Food Broker - Big Picture](https://i.imgur.com/Ll4nQgo.png)
