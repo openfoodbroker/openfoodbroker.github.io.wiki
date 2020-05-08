@@ -6,5 +6,5 @@
 
 * In ["_The Iron Chancellor_"](https://archive.org/stream/galaxymagazine-1958-05/Galaxy_1958_05#page/n121/mode/2up) by R. Silverberg a family purchases a cooking robot capable of leveraging effective weight reduction diets. (1958)
 * Remy the rat [controls](https://bloximages.newyork1.vip.townnews.com/tulsaworld.com/content/tncms/assets/v3/editorial/5/b4/5b482a2e-b166-55eb-be9c-86f6cff486db/523e14fbe32a2.image.jpg) his human friend to cook - [_Ratatouille_](https://en.wikipedia.org/wiki/Ratatouille_(film)) (2007)
-* In the Episode of Season 1 of this TV series, bot Arisa recomputes a recipe towards a better nutrient balance displaying a traditional meal to be irrationally unhealthy: "Change the sausage to liver.
-Boil the eggs. Add cress salad." Also, another quote from her in another episode as she works herself at a counter: "With your body mass, every calorie could be lethal." [_Better than us_](https://en.wikipedia.org/wiki/Better_than_Us) (2018)
+* In the Episode of Season 1 of this TV series, bot Arisa recomputes a recipe towards a better nutrient balance displaying a traditional meal to be irrationally unhealthy: "_Change the sausage to liver._
+_Boil the eggs. Add cress salad._" Also, another quote from her in another episode as she works herself at a counter: "_With your body mass, every calorie could be lethal._" [_Better than us_](https://en.wikipedia.org/wiki/Better_than_Us) (2018)
