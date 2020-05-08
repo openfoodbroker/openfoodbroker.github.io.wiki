@@ -1,5 +1,5 @@
 # Real
-* [How IBM's Chef Watson Actually Works](https://www.bonappetit.com/entertaining-style/trends-news/article/how-ibm-chef-watson-works) (2014)
+* [How IBM's Chef Watson Actually Works](https://www.bonappetit.com/entertaining-style/trends-news/article/how-ibm-chef-watson-works) (2014). See also: [Cognitive Cooking with Chef Watson](https://www.amazon.de/Cognitive-Cooking-Chef-Watson-Innovation/dp/149262571X)(2015)
 * [The Chef of the Future Makes Only One Dish](https://www.grubstreet.com/2017/01/the-limits-and-possibilities-of-a-robot-chef.html) (2017)
 
 # Fictional
