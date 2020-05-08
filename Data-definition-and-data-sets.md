@@ -2,7 +2,8 @@
 
 ## Recipes
 
-[Schema.org](https://schema.org/Recipe) type; used by many recipe websites.
+* [Schema.org](https://schema.org/Recipe) type; used by many recipe websites.
+* [Open recipes](https://github.com/dspray95/open-recipe)
 
 # Data sets
 
