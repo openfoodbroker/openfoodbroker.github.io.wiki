@@ -3,7 +3,7 @@
 ## Recipes
 
 * [Schema.org](https://schema.org/Recipe) type; used by many recipe websites.
-* [Open recipes](https://github.com/dspray95/open-recipe)
+* [Open recipe](https://github.com/dspray95/open-recipe) - built around BBC data? Possibly based on Schema.org's specifications.
 
 # Data sets
 
