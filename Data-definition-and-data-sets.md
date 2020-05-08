@@ -1,3 +1,11 @@
+# Data definition
+
+## Recipes
+
+[Schema.org](https://schema.org/Recipe) type; used by many recipe websites.
+
+# Data sets
+
 # 2019
 
 * [Simplified-recipes-1M dataset](https://dominikschmidt.xyz/simplified-recipes-1M/). This datasets features n-tuples of food names extracted from ingredients, dropping all other data. Referenced sources are the MIT 1M dataset and some other recipes datasets from Kaggle.
