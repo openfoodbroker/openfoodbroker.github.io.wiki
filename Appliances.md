@@ -3,7 +3,7 @@
 * [The Chef of the Future Makes Only One Dish](https://www.grubstreet.com/2017/01/the-limits-and-possibilities-of-a-robot-chef.html) (2017)
 
 # Fictional
-* Magic tablecloth, or wishing table, is a general concept of a tablecloth able to conjure up food in folk fairy tales across Europe.
+* _Magic tablecloth_, or _wishing table_, is a general concept of a tablecloth able to conjure up food in folk fairy tales across Europe.
 * [Evenings on a Farm Near Dikanka](https://en.wikipedia.org/wiki/Evenings_on_a_Farm_Near_Dikanka) by Nikolay Gogol. A local magician enchants food to levitate into his mouth. (1832) - This episode in a [movie adaptation](https://www.youtube.com/watch?v=ePG-07lsbLc).
 * The "scientific restaurants" offer their guests new experiences:  "_The silver mouthpiece was then placed in the mouth and one pressed upon a red button. The liquid food which one selected would then begin to flow into the mouth, its rate of speed controlled by the red button._" "_Ralph 124C 41+: A Romance of the Year 2660_" by Hugo Gernsback. (Modern Electrics magazine in 1911–1912)
 * The [Billow Feeding Machine](https://thekidshouldseethis.com/post/charlie-chaplin-the-billows-feeding-machine-modern-times-1936) demonstration feat. Charlie Chaplin in [_Modern Times_](https://en.wikipedia.org/wiki/Modern_Times_(film)): "_Don’t stop for lunch: be ahead of your competitor. The Billows Feeding Machine will eliminate the lunch hour, increase your production, and decrease your overhead._" (1936)
