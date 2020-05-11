@@ -16,3 +16,5 @@
 # 2017
 
 * [140000 recipes](https://archive.org/details/recipes-en-201706) in English language scraped using [recipe-scrapers](https://github.com/hhursev/recipe-scrapers) project. Provides also scraping code.
+
+* [Recipe Ingredients Dataset](https://www.kaggle.com/kaggle/recipe-ingredients-dataset) at Kaggle
